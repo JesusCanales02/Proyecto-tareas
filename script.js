@@ -1,7 +1,6 @@
 let pendingTasks = [];
 let completedTasks = [];
 
-// cambiar tabs
 function showTab(tabId, event) {
 
     document.querySelectorAll('.tab-section').forEach(tab => {
@@ -17,7 +16,6 @@ function showTab(tabId, event) {
     event.target.classList.add('active');
 }
 
-// AGREGAR TAREA (con título + descripción)
 function addTask() {
 
     const title = document.getElementById('taskTitle').value.trim();
@@ -63,7 +61,6 @@ function renderPendingTasks() {
     });
 }
 
-// completar tarea
 function completeTask(index) {
 
     const completed = pendingTasks.splice(index, 1);
@@ -77,7 +74,6 @@ function completeTask(index) {
     showDashboard();
 }
 
-// mostrar completadas + botón eliminar
 function renderCompletedTasks() {
 
     const list = document.getElementById('completedList');
@@ -100,7 +96,6 @@ function renderCompletedTasks() {
     });
 }
 
-// ELIMINAR COMPLETADA
 function deleteCompleted(index) {
 
     completedTasks.splice(index, 1);
@@ -109,7 +104,6 @@ function deleteCompleted(index) {
     updateStats();
 }
 
-// stats
 function updateStats() {
 
     document.getElementById('totalTasks').textContent =
@@ -122,7 +116,6 @@ function updateStats() {
         pendingTasks.length;
 }
 
-// dashboard
 function showDashboard() {
 
     document.querySelectorAll('.tab-section').forEach(tab => {
