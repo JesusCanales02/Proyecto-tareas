@@ -1,0 +1,19 @@
+body{
+    background-color: #faf6f9;
+}
+h1{
+    font-weight: bold;
+}
+.card{
+    border: none;
+    border-radius: 15px;
+}
+.list-group-item{
+    border-radius: 10px !important;
+    margin-bottom: 10px;
+
+}
+button{
+    border-radius: 10px !important;
+    
+}
